@@ -1,11 +1,14 @@
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=dmutt7&color=DEFF27&label=monster-farts">
 
-  
+
+<br/> 
 <br/>
+me & bean
 <br/>
-<img height="200" alt="63289" src="https://github.com/user-attachments/assets/34b9dbfd-161b-41f9-8abf-ff21d12f57ea" />
+<img height="200" alt="63296" src="https://github.com/user-attachments/assets/57391011-8b2b-41e7-b87c-57791592dc1e" />
 <br/>
+
 
   @ safe serv #1 : -15 iwc
 <br/><sub>_" you ain't buyin in? just keep watchin!!!"_<br/> 
