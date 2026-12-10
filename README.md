@@ -4,9 +4,7 @@
   
 <br/>
 <br/>
-<img height="200" alt="63277" src="https://github.com/user-attachments/assets/bceaaf92-560d-476d-8b7d-0b0e7a9fde97" />
-
-revamp soon okeyy? ^_^
+<img height="200" alt="63289" src="https://github.com/user-attachments/assets/34b9dbfd-161b-41f9-8abf-ff21d12f57ea" />
 <br/>
 
   @ safe serv #1 : -15 iwc
