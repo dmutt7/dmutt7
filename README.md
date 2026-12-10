@@ -1,11 +1,12 @@
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=dmutt7&color=DEFF27&label=monster-farts">
-<br/>
+
   
+<br/>
+<br/>
+<img height="200" alt="63277" src="https://github.com/user-attachments/assets/bceaaf92-560d-476d-8b7d-0b0e7a9fde97" />
 
-<img width="334" height="329" alt="63277" src="https://github.com/user-attachments/assets/bceaaf92-560d-476d-8b7d-0b0e7a9fde97" />
-revamp soon ok....
-
+revamp soon okeyy? (⁠｡⁠・⁠/⁠/⁠ε⁠/⁠/⁠・⁠｡⁠)
 <br/>
 
   @ safe serv #1 : -15 iwc
