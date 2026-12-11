@@ -6,7 +6,8 @@
 <br/>
 revamping okey..?ok..
 <br/>
-<img height="200" alt="me and beanie" src="https://github.com/user-attachments/assets/874814f6-9387-4557-9ef7-ba9514099a41" />
+<img height="300" alt="63418" src="https://github.com/user-attachments/assets/4db7a19c-f3fb-4ae9-8727-b174c8c083c0" />
+
 <br/>or whatever, who caress??? anyway!!!<br/> 
 
 **ᨳ** ‎ [𝙧𝙚𝙣𝙩𝙧𝙮](https://rentry.co/norrsainz)  :  [新𝙗𝙤𝙤𝙠](https://dmutt7.atabook.org/)  :  [𝙨𝙩𝙧𝙖𝙬𝙥𝙖𝙜𝙚](https://dmutt7.straw.page/) ‎ **ଓ**
