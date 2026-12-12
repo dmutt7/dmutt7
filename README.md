@@ -1,13 +1,8 @@
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=dmutt7&color=FF682D&label=team-orders">
-
-
-<br/> 
-<br/>
-revamping okey..?ok..
+ 
 <br/>
 <img height="300" alt="beananddee" src="https://github.com/user-attachments/assets/6976add8-163e-485b-bdc9-36068440620b" />
-
 <br/>or whatever, who caress??? anyway!!!<br/> 
 
 **ᨳ** ‎ [𝙧𝙚𝙣𝙩𝙧𝙮](https://rentry.co/norrsainz)  :  [新𝙗𝙤𝙤𝙠](https://dmutt7.atabook.org/)  :  [𝙨𝙩𝙧𝙖𝙬𝙥𝙖𝙜𝙚](https://dmutt7.straw.page/) ‎ **ଓ**
