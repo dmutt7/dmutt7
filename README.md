@@ -8,7 +8,7 @@
 
 <br/>
  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Pixelify+Sans&pause=1000&color=F7E600&center=true&vCenter=true&width=435&lines=and+the+universe+said%2C;%22i+love+you...%22;because+you+are+love...)](https://git.io/typing-svg) 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Pixelify+Sans&pause=1000&color=F7E600&center=true&vCenter=true&width=435&lines=and+the+universe+said%2C;%22i+love+you...%22;because+YOU+are+love.)](https://git.io/typing-svg) 
 <br/>
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=hpvy7u3a5ewsaqd808vwnxcls&cover_image=true&theme=natemoo-re&show_offline=false&background_color=00C13A&interchange=false&bar_color=E95C36&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
