@@ -6,7 +6,7 @@
 <br/>
 revamping okey..?ok..
 <br/>
-<img height="400" alt="beananddee" src="https://github.com/user-attachments/assets/6976add8-163e-485b-bdc9-36068440620b" />
+<img height="300" alt="beananddee" src="https://github.com/user-attachments/assets/6976add8-163e-485b-bdc9-36068440620b" />
 
 <br/>or whatever, who caress??? anyway!!!<br/> 
 
